@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarathi Dev M — AI &amp; Machine Learning Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Fixed Left Social Rail -->
+  <aside class="social-rail" aria-label="Social links">
+    <a class="social-icon-btn" href="https://github.com/sarathidevmanikandan-del" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+    </a>
+    <a class="social-icon-btn" href="https://www.linkedin.com/in/sarathi-dev-m" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+    </a>
+    <a class="social-icon-btn" href="mailto:sarathidevmanikandan@gmail.com" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+    <a class="social-icon-btn" href="tel:+918524949100" aria-label="Phone" title="Phone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </aside>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <button type="button" class="brand" data-page="home">
+        <span class="brand-mark">SD</span>
+        <span>Sarathi Dev M</span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><button type="button" data-page="about">About</button></li>
+          <li><button type="button" data-page="capabilities">Capabilities</button></li>
+          <li><button type="button" data-page="skills">Skills</button></li>
+          <li><button type="button" data-page="work">Work</button></li>
+          <li><button type="button" data-page="tech-stack">Tech Stack</button></li>
+          <li><button type="button" data-page="contact">Contact</button></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-connect" data-page="contact">Connect</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <button type="button" data-page="home">Home</button>
+      <button type="button" data-page="about">About</button>
+      <button type="button" data-page="capabilities">Capabilities</button>
+      <button type="button" data-page="skills">Skills</button>
+      <button type="button" data-page="work">Work</button>
+      <button type="button" data-page="tech-stack">Tech Stack</button>
+      <button type="button" data-page="contact">Contact</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME (Full-Screen Layered "PORTFOLIO" Hero) -->
+    <section class="page-view" id="page-home" aria-label="Home">
+      <div class="video-hero">
+        <div class="hero-ambient-glow" aria-hidden="true"></div>
+        <div class="hero-stage">
+          <!-- Portfolio lettering -->
+          <div class="giant-word-wrap" aria-hidden="true">
+            <h2 class="giant-word" id="giantWord">
+              <span class="word-letter">P</span><span class="word-letter">O</span><span class="word-letter">R</span><span class="word-letter">T</span><span class="word-letter">F</span><span class="word-letter">O</span><span class="word-letter">L</span><span class="word-letter">I</span><span class="word-letter">O</span>
+            </h2>
+          </div>
+
+          <!-- Transparent Cutout Portrait Centered at Bottom Over Letters -->
+          <div class="hero-portrait-layer">
+            <img src="profile.png" width="900" height="1051" fetchpriority="high" alt="Portrait of Sarathi Dev M" />
+          </div>
+
+          <!-- White Badge Near Head Showing Project Count -->
+          <div class="project-count-badge" id="heroProjectBadge">
+            <span class="badge-count" id="heroProjectCount">5</span>
+            <span class="badge-label">Projects</span>
+          </div>
+
+          <!-- Left Greeting Overlay -->
+          <div class="hero-float-left">
+            <div class="hero-script">Hi, I am</div>
+            <h1 class="hero-name-italic">Sarathi</h1>
+            <div class="mobile-socials">
+              <a class="social-icon-btn" href="https://github.com/sarathidevmanikandan-del" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </a>
+              <a class="social-icon-btn" href="https://www.linkedin.com/in/sarathi-dev-m" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              </a>
+              <a class="social-icon-btn" href="mailto:sarathidevmanikandan@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+              <a class="social-icon-btn" href="tel:+918524949100" aria-label="Phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Roles -->
+          <div class="hero-float-right">
+            <div class="role-item role-1">
+              <span class="role-diamond" aria-hidden="true"></span>
+              <span>AI &amp; ML Developer</span>
+            </div>
+            <div class="role-item role-2">
+              <span class="role-diamond" aria-hidden="true"></span>
+              <span>UI/UX Designer</span>
+            </div>
+            <div class="role-item role-3">
+              <span class="role-diamond" aria-hidden="true"></span>
+              <span>Web Developer</span>
+            </div>
+          </div>
+
+          <!-- Bottom-right Projects Trigger -->
+          <button type="button" class="hero-projects-trigger" data-page="work">
+            <span>Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="page-view" id="page-about" aria-label="About Me">
+      <div class="page-section">
+        <div class="container page-offset">
+          <div class="eyebrow">About Me</div>
+          <h2 class="page-title">Curious by nature. Driven by systems.</h2>
+          <div class="about-grid">
+            <div class="about-copy">
+              <p>
+                I'm Sarathi Dev M, a B.Sc. Artificial Intelligence and Machine Learning student at Rathinam Global Deemed to be University (expected 2028). With hands-on experience across 10+ hackathons, I focus on turning emerging research into practical software and connected hardware prototypes.
+              </p>
+              <p>
+                From real-time voice-clone call protection and dual-layer smart campus systems to water sustainability IoT and Post-Quantum Cryptography, I enjoy adapting to unfamiliar domains and building clean, purposeful solutions.
+              </p>
+              <div class="tag-row">
+                <span class="tag-pill">B.Sc. AI &amp; ML</span>
+                <span class="tag-pill">10+ Hackathons</span>
+                <span class="tag-pill">Multi-Cloud Learner</span>
+                <span class="tag-pill">Quantum Security</span>
+              </div>
+            </div>
+
+            <aside class="achievement-card" aria-label="Achievement highlight">
+              <div class="achievement-badge">
+                <span>★</span>
+                <span>Achievement</span>
+              </div>
+              <h3>1st Place Hackathon Winner</h3>
+              <p>
+                1st place in a hackathon with my team for the Smart Campus Student Monitoring System. My role: research, references and the presentation.
+              </p>
+              <div class="meta-list">
+                <div><strong>Course:</strong> B.Sc. Artificial Intelligence and Machine Learning</div>
+                <div><strong>University:</strong> Rathinam Global Deemed to be University</div>
+                <div><strong>Expected Graduation:</strong> 2028</div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES (What I Do) -->
+    <section class="page-view" id="page-capabilities" aria-label="Capabilities">
+      <div class="page-section">
+        <div class="container page-offset">
+          <div class="eyebrow">What I Do</div>
+          <h2 class="page-title">Architecting Intelligent Systems.</h2>
+          <p class="page-intro">
+            Combining machine learning models, structured data pipelines and connected devices to solve real-world problems.
+          </p>
+
+          <div class="capabilities-grid">
+            <div class="cap-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4Z"/><path d="M6 10v1a6 6 0 0 0 12 0v-1"/><path d="M12 17v5"/><path d="M8 22h8"/></svg>
+              </div>
+              <div class="cap-num" aria-label="Capability 01">01</div>
+              <h3>AI &amp; Data Engineering</h3>
+              <p>
+                Prototyping speech-spoof classifiers, computer vision workflows and structured SQL data pipelines, backed by Python, FastAPI and cloud inference services.
+              </p>
+              <ul class="cap-list">
+                <li>Python, SQL, OpenCV, Audio Signal Analysis</li>
+                <li>Post-Quantum Cryptography (PQC) and Qubit Analogies</li>
+              </ul>
+            </div>
+
+            <div class="cap-card">
+              <div class="cap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="cap-num" aria-label="Capability 02">02</div>
+              <h3>Applications &amp; IoT Systems</h3>
+              <p>
+                Designing Android safety utilities, RFID/NFC smart campus attendance architectures, ESP32 water-quality dashboards and full-stack construction marketplaces.
+              </p>
+              <ul class="cap-list">
+                <li>Android, Cloud REST, PostgreSQL</li>
+                <li>ESP32 Microcontrollers, RFID/NFC, AWS Cloud</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (Skill Matrix) -->
+    <section class="page-view" id="page-skills" aria-label="Skills">
+      <div class="page-section">
+        <div class="container page-offset">
+          <div class="eyebrow">Skill Matrix</div>
+          <h2 class="page-title">Structured Technical Foundations.</h2>
+
+          <div class="tier-filters" role="group" aria-label="Filter skills by tier">
+            <button type="button" class="tier-btn active" aria-pressed="true" data-tier="all">All Tiers</button>
+            <button type="button" class="tier-btn" aria-pressed="false" data-tier="tier-1">Tier 1</button>
+            <button type="button" class="tier-btn" aria-pressed="false" data-tier="tier-2">Tier 2</button>
+            <button type="button" class="tier-btn" aria-pressed="false" data-tier="tier-3">Tier 3</button>
+          </div>
+
+          <div class="skills-tiers">
+            <div class="tier-block" data-tier-block="tier-1">
+              <h3 class="tier-title">
+                <span class="tier-badge">Tier 1</span>
+                <span>Programming and Data Foundations</span>
+              </h3>
+              <div class="skill-cards-grid">
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-level">Proficient</span>
+                  </div>
+                  <p>Core language for problem solving, AI/ML prototyping, audio and vision processing, and REST APIs.</p>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">SQL</span>
+                    <span class="skill-level">Strong Foundation</span>
+                  </div>
+                  <p>Relational schema design, structured querying and managing transactional records.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tier-block" data-tier-block="tier-2">
+              <h3 class="tier-title">
+                <span class="tier-badge">Tier 2</span>
+                <span>Cloud and Developer Workflow</span>
+              </h3>
+              <div class="skill-cards-grid">
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">Multi-Cloud, AWS</span>
+                    <span class="skill-level">Learning and Building</span>
+                  </div>
+                  <p>Deploying static web apps on S3, running compute on EC2, and exploring AWS Rekognition, Polly and SageMaker Canvas.</p>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">GitHub</span>
+                    <span class="skill-level">Familiar</span>
+                  </div>
+                  <p>Version control, collaborative repositories and project documentation.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tier-block" data-tier-block="tier-3">
+              <h3 class="tier-title">
+                <span class="tier-badge">Tier 3</span>
+                <span>Applied Domains and Emerging Technology</span>
+              </h3>
+              <div class="skill-cards-grid">
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">AI, Computer Vision and Backend</span>
+                    <span class="skill-level">Prototyping</span>
+                  </div>
+                  <p>OpenCV face matching, FastAPI and responsive interfaces.</p>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-head">
+                    <span class="skill-name">IoT and Hardware</span>
+                    <span class="skill-level">Research and Hardware</span>
+                  </div>
+                  <p>ESP32 sensor telemetry, RFID/NFC gate systems and Zero Liquid Discharge (ZLD) water sustainability.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / SELECTED PROJECTS -->
+    <section class="page-view" id="page-work" aria-label="Selected Projects">
+      <div class="page-section projects-section">
+        <div class="container page-offset">
+          <div class="page-top-bar">
+            <div class="projects-arrows" aria-label="Browse projects">
+              <button type="button" class="arrow-circle-btn" id="projPrevBtn" aria-label="Previous project group">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <button type="button" class="arrow-circle-btn" id="projNextBtn" aria-label="Next project group">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-header-center">
+            <h2 class="projects-heading">Selected <span class="projects-emphasis">Projects</span></h2>
+            <p class="page-intro">
+              Five core projects spanning voice-spoof AI safety, dual-layer campus IoT, unified PropTech, water sustainability research, and Post-Quantum Cryptography.
+            </p>
+            <div class="project-toggle-pill" role="group" aria-label="Project platform">
+              <button type="button" class="proj-toggle-btn active" aria-pressed="true" data-platform="mobile">Mobile Apps</button>
+              <button type="button" class="proj-toggle-btn" aria-pressed="false" data-platform="web">Web &amp; Desktop</button>
+            </div>
+          </div>
+
+          <div class="projects-showcase-grid mode-mobile" id="projectsList" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="page-view" id="page-tech-stack" aria-label="Tech Stack">
+      <div class="page-section tech-stack-section">
+        <!-- Subtle Constellation Network Backdrop -->
+        <svg class="tech-constellation" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g stroke="rgba(119, 113, 106, 0.2)" stroke-width="1">
+            <line x1="60" y1="120" x2="190" y2="210" />
+            <line x1="190" y1="210" x2="110" y2="370" />
+            <line x1="110" y1="370" x2="230" y2="490" />
+            <line x1="190" y1="210" x2="320" y2="150" />
+            <line x1="1380" y1="140" x2="1250" y2="240" />
+            <line x1="1250" y1="240" x2="1340" y2="390" />
+            <line x1="1340" y1="390" x2="1210" y2="510" />
+            <line x1="1250" y1="240" x2="1130" y2="170" />
+          </g>
+          <g fill="rgba(217, 203, 184, 0.85)">
+            <circle cx="60" cy="120" r="3" />
+            <circle cx="190" cy="210" r="4" />
+            <circle cx="110" cy="370" r="3" />
+            <circle cx="230" cy="490" r="3.5" />
+            <circle cx="320" cy="150" r="2.5" />
+            <circle cx="1380" cy="140" r="3" />
+            <circle cx="1250" cy="240" r="4" />
+            <circle cx="1340" cy="390" r="3" />
+            <circle cx="1210" cy="510" r="3.5" />
+            <circle cx="1130" cy="170" r="2.5" />
+          </g>
+        </svg>
+
+        <div class="container page-offset tech-container">
+          <div class="tech-header-center">
+            <div class="tech-eyebrow">
+              <span class="tech-eyebrow-line" aria-hidden="true"></span>
+              <span>TECH STACK</span>
+              <span class="tech-eyebrow-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="tech-heading">Core Tools &amp; <span class="tech-heading-grad">Technologies</span></h2>
+            <p class="tech-subtitle">
+              Technologies I use, explore and continuously learn to build intelligent solutions.
+            </p>
+            <div class="tech-divider" aria-hidden="true">
+              <span class="tech-divider-dot"></span>
+            </div>
+          </div>
+
+          <div class="tech-showcase-stage">
+            <!-- Top Row: 4 Cards -->
+            <div class="tech-row tech-row-top">
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- Python Logo -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <path fill="#3776AB" d="M31.7 8c-11.2 0-10.5 4.9-10.5 4.9v5.1h10.7v1.5H17s-7.2-.8-7.2 10.6c0 11.4 6.3 11 6.3 11h3.8v-5.3s-.2-6.3 6.2-6.3h10.6s5.9.1 5.9-5.8V14c0 0 .9-6-10.9-6zm-5.8 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+                    <path fill="#FFD43B" d="M32.3 56c11.2 0 10.5-4.9 10.5-4.9v-5.1H32.1v-1.5H47s7.2.8 7.2-10.6c0-11.4-6.3-11-6.3-11h-3.8v5.3s.2 6.3-6.2 6.3H27.3s-5.9-.1-5.9 5.8V50c0 0-.9 6 10.9 6zm5.8-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+                  </svg>
+                </div>
+                <h3>Python</h3>
+                <p>Powerful language for AI/ML, data analysis and more.</p>
+                <span class="tech-pill pill-emerald"><i class="pill-dot"></i>Familiar</span>
+              </article>
+
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- SQL Database Cylinder -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <ellipse cx="32" cy="15" rx="18" ry="6.5" fill="#38bdf8"/>
+                    <path fill="#0284c7" d="M14 15v10c0 3.6 8.1 6.5 18 6.5s18-2.9 18-6.5V15c0 3.6-8.1 6.5-18 6.5S14 18.6 14 15z"/>
+                    <path fill="#0369a1" d="M14 26v10c0 3.6 8.1 6.5 18 6.5s18-2.9 18-6.5V26c0 3.6-8.1 6.5-18 6.5S14 29.6 14 26z"/>
+                    <path fill="#1d4ed8" d="M14 37v10c0 3.6 8.1 6.5 18 6.5s18-2.9 18-6.5V37c0 3.6-8.1 6.5-18 6.5S14 40.6 14 37z"/>
+                    <ellipse cx="32" cy="15" rx="18" ry="6.5" fill="none" stroke="#bae6fd" stroke-width="1.2"/>
+                  </svg>
+                </div>
+                <h3>SQL</h3>
+                <p>Manage and analyze data efficiently.</p>
+                <span class="tech-pill pill-blue"><i class="pill-dot"></i>Strong Foundation</span>
+              </article>
+
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- GitHub Octocat -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <path fill="#f8fafc" d="M32 8C18.7 8 8 18.7 8 32c0 10.6 6.9 19.6 16.4 22.8 1.2.2 1.6-.5 1.6-1.2v-4.2c-6.7 1.5-8.1-3.2-8.1-3.2-1.1-2.8-2.7-3.5-2.7-3.5-2.2-1.5.2-1.5.2-1.5 2.4.2 3.7 2.5 3.7 2.5 2.1 3.7 5.6 2.6 7 2 .2-1.6.8-2.6 1.5-3.2-5.3-.6-10.9-2.7-10.9-11.9 0-2.6.9-4.8 2.5-6.5-.2-.6-1.1-3.1.2-6.4 0 0 2-.6 6.6 2.5a23 23 0 0 1 12 0c4.6-3.1 6.6-2.5 6.6-2.5 1.3 3.3.5 5.8.2 6.4 1.6 1.7 2.5 3.9 2.5 6.5 0 9.2-5.6 11.3-11 11.9.9.7 1.6 2.2 1.6 4.4v6.6c0 .7.4 1.4 1.7 1.2C49.1 51.6 56 42.6 56 32 56 18.7 45.3 8 32 8z"/>
+                  </svg>
+                </div>
+                <h3>GitHub</h3>
+                <p>Version control and collaborative development.</p>
+                <span class="tech-pill pill-blue"><i class="pill-dot"></i>Familiar</span>
+              </article>
+
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- AWS Cloud -->
+                  <svg viewBox="0 0 80 64" aria-hidden="true">
+                    <text x="40" y="34" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" font-size="24" letter-spacing="-0.5">aws</text>
+                    <path fill="none" stroke="#ff9900" stroke-width="3.2" stroke-linecap="round" d="M16 42c13 9 34 9 47 0"/>
+                    <path fill="#ff9900" d="M61 38l6 3.2-2.8 6.3-1.2-4.8z"/>
+                  </svg>
+                </div>
+                <h3>AWS Cloud</h3>
+                <p>Build and deploy scalable cloud solutions.</p>
+                <span class="tech-pill pill-violet"><i class="pill-dot"></i>Learning</span>
+              </article>
+            </div>
+
+            <!-- Bottom Row: 3 Centered Cards -->
+            <div class="tech-row tech-row-bottom">
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- OpenCV 3-Ring Logo -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <path fill="#ef4444" d="M32 10a10 10 0 1 0 8.7 15l-4.5-2.6a4.8 4.8 0 1 1-4.2-7.2c2 0 3.7 1.1 4.5 2.8l4.5-2.6A10 10 0 0 0 32 10z"/>
+                    <path fill="#22c55e" d="M19 32a10 10 0 1 0 8.7 15l-4.5-2.6a4.8 4.8 0 1 1-4.2-7.2c2 0 3.7 1.1 4.5 2.8l4.5-2.6A10 10 0 0 0 19 32z"/>
+                    <path fill="#3b82f6" d="M45 32a10 10 0 1 0 8.7 15l-4.5-2.6a4.8 4.8 0 1 1-4.2-7.2c2 0 3.7 1.1 4.5 2.8l4.5-2.6A10 10 0 0 0 45 32z"/>
+                  </svg>
+                </div>
+                <h3>OpenCV</h3>
+                <p>Computer vision and image processing.</p>
+                <span class="tech-pill pill-blue"><i class="pill-dot"></i>Learning</span>
+              </article>
+
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- FastAPI Circle + Bolt -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <circle cx="32" cy="32" r="22" fill="#05998b"/>
+                    <path fill="#ffffff" d="M34.5 16L22 35h10l-2.5 13L42 29H32z"/>
+                  </svg>
+                </div>
+                <h3>FastAPI</h3>
+                <p>Modern, high-performance Python framework.</p>
+                <span class="tech-pill pill-emerald"><i class="pill-dot"></i>Familiar</span>
+              </article>
+
+              <article class="tech-card">
+                <div class="tech-icon-wrap">
+                  <!-- ESP32 IoT Chip + Wireless Waves -->
+                  <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <rect x="14" y="18" width="26" height="28" rx="4" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+                    <rect x="20" y="24" width="14" height="16" rx="2" fill="#0f172a" stroke="#64748b" stroke-width="1.4"/>
+                    <g stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+                      <line x1="20" y1="14" x2="20" y2="18"/><line x1="27" y1="14" x2="27" y2="18"/><line x1="34" y1="14" x2="34" y2="18"/>
+                      <line x1="20" y1="46" x2="20" y2="50"/><line x1="27" y1="46" x2="27" y2="50"/><line x1="34" y1="46" x2="34" y2="50"/>
+                      <line x1="10" y1="25" x2="14" y2="25"/><line x1="10" y1="32" x2="14" y2="32"/><line x1="10" y1="39" x2="14" y2="39"/>
+                    </g>
+                    <path fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" d="M45 27a8 8 0 0 1 0 10M50 22a14 14 0 0 1 0 20"/>
+                  </svg>
+                </div>
+                <h3>ESP32 IoT</h3>
+                <p>IoT development with powerful connectivity.</p>
+                <span class="tech-pill pill-blue"><i class="pill-dot"></i>Learning</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Decorative HUD Side Badges + Bottom Glowing Platform Ring -->
+          <div class="tech-hud-row" aria-hidden="true">
+            <div class="tech-hud-tag tech-hud-left">
+              <span class="hud-code-icon">&lt;/&gt;</span>
+              <span class="hud-code-text">CODE &bull; BUILD &bull; INNOVATE</span>
+            </div>
+
+            <div class="tech-platform-ring"></div>
+
+            <div class="tech-hud-tag tech-hud-right">
+              <span class="hud-bars"><i></i><i></i><i></i></span>
+              <span class="hud-quote">Turning<br/>Ideas into<br/>Intelligent<br/>Solutions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page-view" id="page-contact" aria-label="Contact">
+      <div class="page-section">
+        <div class="container page-offset">
+          <div class="contact-card">
+            <div>
+              <div class="eyebrow">Contact</div>
+              <h2>Let's build what's next.</h2>
+              <p>
+                Open to hackathon collaborations, AI/ML research projects, internships and conversations about emerging technology.
+              </p>
+              <a href="mailto:sarathidevmanikandan@gmail.com" class="btn btn-primary">Send an Email →</a>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">Email</div>
+                  <a class="contact-row-val" href="mailto:sarathidevmanikandan@gmail.com">sarathidevmanikandan@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="sarathidevmanikandan@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">Mobile</div>
+                  <a class="contact-row-val" href="tel:+918524949100">+91 85249 49100</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+91 85249 49100">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">GitHub</div>
+                  <a class="contact-row-val" href="https://github.com/sarathidevmanikandan-del" target="_blank" rel="noopener noreferrer">github.com/sarathidevmanikandan-del</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">LinkedIn</div>
+                  <a class="contact-row-val" href="https://www.linkedin.com/in/sarathi-dev-m" target="_blank" rel="noopener noreferrer">linkedin.com/in/sarathi-dev-m</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sarathi Dev M</span>
+      <span>|</span>
+      <span>B.Sc. AI &amp; ML, Rathinam Global Deemed to be University</span>
+      <span>|</span>
+      <a href="#top" class="back-to-top" id="backToTop">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Focused Project Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
